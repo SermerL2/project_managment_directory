@@ -1,0 +1,258 @@
+Added Component: Designator=D1(TSR 1-2450)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "3D_Body"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "BOM"; Value = "Линейный преобразователь напряжения"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Schlib1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_date"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Height"; Value = "14,2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Weight"; Value = "1,9"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Country"; Value = "Швейцария"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Library_engineer"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Livestatus"; Value = "Выпускается"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Traco Power"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MTBF"; Value = "25'710'000 h"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notes"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SIP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package_type"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "TSR 1-2450"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Check"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "System"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TU"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Version"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Work_Temperature"; Value = "-40…85"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Производитель Link"; Value = "https://www.tracopower.com/"; VariantName = "[No Variations]"
+Added Component: Designator=R1(0805)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "3D_Body"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "BOM"; Value = "Резистор 10 кОм"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Schlib1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_date"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Height"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Weight"; Value = "0.010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Country"; Value = "Российская Федерация"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Library_engineer"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Livestatus"; Value = "Выпускается"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "АО "НПО"ЭКРОН""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MTBF"; Value = "25000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notes"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package_type"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "Р1-12-0,125-10кОм:5%-М-"А""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Peak_Power"; Value = "0.125 Вт"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Peak_Voltage"; Value = "150 В"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Check"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "System"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TU"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10 кОм"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value_to_Sheet"; Value = "10 к"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Version"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Work_Temperature"; Value = "-60…155"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Производитель Link"; Value = "https://www.erkon-nn.ru/"; VariantName = "[No Variations]"
+Added Component: Designator=R2(0805)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "3D_Body"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "BOM"; Value = "Резистор 5,7 кОм"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Schlib1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_date"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Height"; Value = "0,4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Weight"; Value = "0,010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Country"; Value = "Российская Федерация"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Library_engineer"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Livestatus"; Value = "Выпускается"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "АО "НПО"ЭКРОН""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MTBF"; Value = "25000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notes"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package_type"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "Р1-12-0,125-5,6кОм:10%-М-"А""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Peak_Power"; Value = "0.125 Вт"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Peak_Voltage"; Value = "150 В"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Check"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "System"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TU"; Value = "АЛЯР.434110.005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "5,6 кOм"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value_to_Sheet"; Value = "5,6 к"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Version"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Work_Temperature"; Value = "-60…155"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Производитель Link"; Value = "https://www.erkon-nn.ru/"; VariantName = "[No Variations]"
+Added Component: Designator=R3(0805)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "3D_Body"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "BOM"; Value = "Резистор 5,7 кОм"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Schlib1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_date"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Height"; Value = "0,4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Weight"; Value = "0,010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Country"; Value = "Российская Федерация"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Library_engineer"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Livestatus"; Value = "Выпускается"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "АО "НПО"ЭКРОН""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MTBF"; Value = "25000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notes"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package_type"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "Р1-12-0,125-5,6кОм:10%-М-"А""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Peak_Power"; Value = "0.125 Вт"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Peak_Voltage"; Value = "150 В"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Check"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "System"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TU"; Value = "АЛЯР.434110.005"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "5,6 кOм"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value_to_Sheet"; Value = "5,6 к"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Version"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Work_Temperature"; Value = "-60…155"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Производитель Link"; Value = "https://www.erkon-nn.ru/"; VariantName = "[No Variations]"
+Added Component: Designator=R4(0805)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "3D_Body"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "BOM"; Value = "Резистор 10 кОм"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Schlib1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_date"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Height"; Value = "0.4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Weight"; Value = "0.010"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Country"; Value = "Российская Федерация"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Library_engineer"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Livestatus"; Value = "Выпускается"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "АО "НПО"ЭКРОН""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MTBF"; Value = "25000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notes"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package_type"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "Р1-12-0,125-10кОм:5%-М-"А""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Peak_Power"; Value = "0.125 Вт"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Peak_Voltage"; Value = "150 В"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Check"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "System"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±5%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TU"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10 кОм"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value_to_Sheet"; Value = "10 к"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Version"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Work_Temperature"; Value = "-60…155"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Производитель Link"; Value = "https://www.erkon-nn.ru/"; VariantName = "[No Variations]"
+Added Component: Designator=VT1(IPS521S)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "3D_Body"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "BOM"; Value = "Интеллектуальный ключ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Schlib1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_date"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Height"; Value = "4,55"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Weight"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Country"; Value = "США"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Library_engineer"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Livestatus"; Value = "Выпускается"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "International Rectifier"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MTBF"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notes"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD220"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package_type"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "IPS521s"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Check"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "System"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TU"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Version"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Work_Temperature"; Value = "-40...+150"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Производитель Link"; Value = "www.irf.com"; VariantName = "[No Variations]"
+Added Component: Designator=VU1(4N27_1)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "3D_Body"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "BOM"; Value = "Оптопара"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Schlib1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_date"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Height"; Value = "3,5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Weight"; Value = "0,9"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Country"; Value = "США"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Library_engineer"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Livestatus"; Value = "Выпускается"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "VISHAY"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MTBF"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notes"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "DIP-6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package_type"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "4N27"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Check"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "System"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TU"; Value = "“”"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Version"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Work_Temperature"; Value = "-55…+100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Производитель Link"; Value = "https://www.vishay.com/"; VariantName = "[No Variations]"
+Added Component: Designator=X1(contacts_4_2.54)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "3D_Body"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "BOM"; Value = "Контакты"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Schlib1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_date"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Height"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Weight"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Country"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Library_engineer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Livestatus"; Value = "Выпускается"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MTBF"; Value = "-1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package_type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Check"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TU"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Version"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Work_temperature"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Производитель Link"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetD1_1 Pin=D1-1
+Added Pin To Net: NetName=NetD1_1 Pin=R4-2
+Added Pin To Net: NetName=NetD1_1 Pin=VT1-3
+Added Pin To Net: NetName=NetD1_1 Pin=VT1-3
+Added Pin To Net: NetName=NetD1_1 Pin=X1-1
+Added Net: Name=NetD1_1
+Added Pin To Net: NetName=NetD1_2 Pin=D1-2
+Added Pin To Net: NetName=NetD1_2 Pin=R2-2
+Added Pin To Net: NetName=NetD1_2 Pin=VT1-1
+Added Pin To Net: NetName=NetD1_2 Pin=X1-4
+Added Net: Name=NetD1_2
+Added Pin To Net: NetName=NetD1_3 Pin=D1-3
+Added Pin To Net: NetName=NetD1_3 Pin=R1-2
+Added Pin To Net: NetName=NetD1_3 Pin=VU1-5
+Added Net: Name=NetD1_3
+Added Pin To Net: NetName=NetR1_1 Pin=R1-1
+Added Pin To Net: NetName=NetR1_1 Pin=VT1-4
+Added Net: Name=NetR1_1
+Added Pin To Net: NetName=NetR2_1 Pin=R2-1
+Added Pin To Net: NetName=NetR2_1 Pin=VU1-2
+Added Net: Name=NetR2_1
+Added Pin To Net: NetName=NetR3_1 Pin=R3-1
+Added Pin To Net: NetName=NetR3_1 Pin=VU1-4
+Added Net: Name=NetR3_1
+Added Pin To Net: NetName=NetR3_2 Pin=R3-2
+Added Pin To Net: NetName=NetR3_2 Pin=VT1-2
+Added Net: Name=NetR3_2
+Added Pin To Net: NetName=NetR4_1 Pin=R4-1
+Added Pin To Net: NetName=NetR4_1 Pin=VT1-5
+Added Pin To Net: NetName=NetR4_1 Pin=X1-2
+Added Net: Name=NetR4_1
+Added Pin To Net: NetName=NetVU1_1 Pin=VU1-1
+Added Pin To Net: NetName=NetVU1_1 Pin=VU1-1
+Added Pin To Net: NetName=NetVU1_1 Pin=VU1-1
+Added Pin To Net: NetName=NetVU1_1 Pin=VU1-1
+Added Pin To Net: NetName=NetVU1_1 Pin=X1-3
+Added Net: Name=NetVU1_1
+Added Class: Name=АЕСН.463562.002Э3изм1
+Added Room: Name=АЕСН.463562.002Э3изм1

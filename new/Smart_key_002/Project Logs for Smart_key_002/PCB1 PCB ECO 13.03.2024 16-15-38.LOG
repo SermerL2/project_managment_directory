@@ -1,0 +1,30 @@
+Added Component: Designator=VU1(4N27_1)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "3D_Body"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "BOM"; Value = "ќптопара"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Schlib1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_date"; Value = "УФ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Height"; Value = "3,5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component_Weight"; Value = "0,9"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Country"; Value = "—Ўј"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "УФ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Library_engineer"; Value = "УФ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Livestatus"; Value = "¬ыпускаетс€"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "VISHAY"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MTBF"; Value = "УФ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notes"; Value = "УФ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "DIP-6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package_type"; Value = "УФ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = "4N27"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Status"; Value = "Check"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "System"; Value = "УФ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TU"; Value = "УФ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Version"; Value = "0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Work_Temperature"; Value = "-55Е+100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ѕроизводитель Link"; Value = "https://www.vishay.com/"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetVU1_1 Pin=VU1-1
+Added Pin To Net: NetName=NetR2_1 Pin=VU1-2
+Added Pin To Net: NetName=NetR3_1 Pin=VU1-4
+Added Pin To Net: NetName=NetD1_3 Pin=VU1-5
+Added Member To Class: ClassName=ј≈—Ќ.463562.002Ё3изм1 Member=Component VU1 4N27
